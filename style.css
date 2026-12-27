@@ -2214,6 +2214,45 @@ body {
   font-weight: 600;
 }
 
+/* ==========================================================================
+   Materials Card
+   ========================================================================== */
+
+.materials-icon {
+  transition: all var(--transition-fast);
+}
+
+.stat-card-interactive:hover .materials-icon {
+  background: var(--cyan);
+  color: #ffffff;
+  transform: scale(1.05);
+}
+
+.materials-card {
+  border-color: rgba(6, 182, 212, 0.28) !important;
+  text-decoration: none;
+}
+
+.materials-card:hover,
+.materials-card:focus-visible {
+  border-color: var(--cyan) !important;
+  box-shadow: 0 8px 24px rgba(6, 182, 212, 0.25) !important;
+}
+
+.materials-val {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-main);
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.materials-sub {
+  color: var(--cyan);
+  font-weight: 600;
+}
+
 .btn-potions {
   display: inline-flex;
   align-items: center;
